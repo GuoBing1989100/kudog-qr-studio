@@ -13,7 +13,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge" alt="License" />
   &nbsp;
-  <img src="https://img.shields.io/badge/authored_by-Kudog-8b5cf6?style=for-the-badge" alt="Author" />
+  <img src="https://img.shields.io/badge/authored_by-kudogxy-8b5cf6?style=for-the-badge" alt="Author" />
   &nbsp;
   <img src="https://img.shields.io/badge/dependencies-CDN_only-a78bfa?style=for-the-badge" alt="Dependencies" />
 </p>
@@ -24,7 +24,7 @@
 
 **Kudog QR Studio** 是一个完全跑在浏览器里的二维码设计与扫码工具 —— 单个 HTML 文件，零后端、零构建。
 
-这一版由 **Kudog** 重做了信息架构与交互：把「填表 → 往下滚 → 找预览 → 找下载」的老流程，改成 **左侧编辑、右侧常驻预览** 的工作台。左边输一个字，右边的码立刻变；配色、Logo、边框一改就所见即所得，下载按钮始终贴在预览下面，不用再翻页找。
+这一版由 **kudogxy** 重做了信息架构与交互：把「填表 → 往下滚 → 找预览 → 找下载」的老流程，改成 **左侧编辑、右侧常驻预览** 的工作台。左边输一个字，右边的码立刻变；配色、Logo、边框一改就所见即所得，下载按钮始终贴在预览下面，不用再翻页找。
 
 11 种内容类型（含 🇲🇾 DuitNow）、ChromaCode 图片融合码、内置扫码器与 EMV 解析、PNG/SVG 导出、可印刷 —— 这些能力原样保留并做了打磨。
 
@@ -125,15 +125,15 @@
 
 ### 本地运行
 ```bash
-git clone https://github.com/aixmbcom/QRstudio.git
-cd QRstudio
+git clone https://github.com/GuoBing1989100/kudog-qr-studio.git
+cd kudog-qr-studio
 python3 -m http.server 8080
 # 打开 http://localhost:8080
 ```
 无需安装依赖、无需构建。直接双击 `index.html` 也能跑（CDN 需要联网）。
 
 ```
-QRstudio/
+kudog-qr-studio/
 ├── index.html      ← 主站（英文，内置 5 语言切换）
 ├── zh.html / ja.html / ko.html / ru.html   ← 各语言 SEO 页面（同一套代码，强制语言）
 ├── worker.js       ← Cloudflare Worker：ChromaCode favicon 代理（可选）
@@ -145,7 +145,7 @@ QRstudio/
 1. Fork 本仓库
 2. **Settings → Pages**
 3. Source 选 `main` 分支、`/ (root)`
-4. 保存后即可通过 `https://<你的用户名>.github.io/QRstudio` 访问
+4. 保存后即可通过 `https://<你的用户名>.github.io/kudog-qr-studio` 访问
 5. 自有域名：GitHub Pages 设置里填域名，Cloudflare 侧 CNAME 指向 `guobing1989100.github.io`，代理状态关掉（仅 DNS）
 
 ---
@@ -164,14 +164,13 @@ QRstudio/
 
 ## 致谢与许可
 
-- 本项目基于 **deadboy18** 的 [qr-studio](https://github.com/deadboy18/qr-studio)（原名 **QR StarCode**，MIT）重构与再设计；原始版权声明完整保留在 [LICENSE](./LICENSE) 中。
 - DuitNow / EMV 相关研究参考：[natsu90](https://github.com/natsu90/emvqr)、[PayNet QR Spec v1.5](https://docs.developer.paynet.my/docs/duitNow-QR/integration/QR-generation-specification/merchant-presented-mode/qr-data-object)。
-- 交互重设计、前端实现与维护：**Kudog**。
+- 设计、前端实现与维护：**kudogxy**。
 
-MIT License © 2025 deadboy18 · © 2026 Kudog
+MIT License © 2026 kudogxy
 
 ---
 
 <p align="center">
-  <sub>Built with care by Kudog — 如果你也用得上，欢迎 Star ⭐</sub>
+  <sub>Built with care by kudogxy — 如果你也用得上，欢迎 Star ⭐</sub>
 </p>
