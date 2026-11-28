@@ -63,6 +63,12 @@
 
 > 原有能力全部保留：11 种类型、ChromaCode、DuitNow EMV 生成与解析、Logo 叠加、8 套节日模板、描边 / 外框 / 反色、2048px 导出、SVG、分享、深浅主题、彩蛋。
 
+### 界面预览
+
+![桌面双栏工作台](screenshots/preview-desktop.png)
+
+![移动端：预览置顶 + 吸底操作条](screenshots/preview-mobile.png)
+
 ---
 
 ## 功能清单
@@ -140,7 +146,7 @@ QRstudio/
 2. **Settings → Pages**
 3. Source 选 `main` 分支、`/ (root)`
 4. 保存后即可通过 `https://<你的用户名>.github.io/QRstudio` 访问
-5. 绑定自有域名时，改 `CNAME` 文件
+5. 如需自有域名，在仓库根目录添加 `CNAME` 文件写入域名
 
 ---
 
