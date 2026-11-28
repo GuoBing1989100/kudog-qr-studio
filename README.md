@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://qrcode.aixmb.cn">
+  <a href="https://qr.148668.xyz">
     <img src="https://img.shields.io/badge/🔗_在线使用-06b6d4?style=for-the-badge" alt="Live Demo" />
   </a>
   &nbsp;
@@ -121,7 +121,7 @@
 ## 快速开始
 
 ### 直接用
-打开 **[qrcode.aixmb.cn](https://qrcode.aixmb.cn)**。
+打开 **[qr.148668.xyz](https://qr.148668.xyz)**。
 
 ### 本地运行
 ```bash
@@ -146,7 +146,7 @@ QRstudio/
 2. **Settings → Pages**
 3. Source 选 `main` 分支、`/ (root)`
 4. 保存后即可通过 `https://<你的用户名>.github.io/QRstudio` 访问
-5. 如需自有域名，在仓库根目录添加 `CNAME` 文件写入域名
+5. 自有域名：GitHub Pages 设置里填域名，Cloudflare 侧 CNAME 指向 `guobing1989100.github.io`，代理状态关掉（仅 DNS）
 
 ---
 
